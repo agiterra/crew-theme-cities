@@ -23,7 +23,9 @@
     "marrakech",
     "istanbul",
     "beirut",
-    "nairobi"
+    "nairobi",
+    "berlin",
+    "dublin"
   ],
   "background": {
     "blend": 0.5,
@@ -48,7 +50,9 @@
       "marrakech": "marrakech.jpg",
       "istanbul": "istanbul.jpg",
       "beirut": "beirut.jpg",
-      "nairobi": "nairobi.jpg"
+      "nairobi": "nairobi.jpg",
+      "berlin": "berlin.jpg",
+      "dublin": "dublin.jpg"
     }
   },
   "badgeColors": {
@@ -170,6 +174,18 @@
       "r": 0.902,
       "g": 0.7451,
       "b": 0.2157,
+      "a": 0.85
+    },
+    "berlin": {
+      "r": 0.08,
+      "g": 0.75,
+      "b": 0.72,
+      "a": 0.85
+    },
+    "dublin": {
+      "r": 0.10,
+      "g": 0.78,
+      "b": 0.85,
       "a": 0.85
     }
   }
